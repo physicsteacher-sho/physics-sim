@@ -221,6 +221,19 @@
   "level": "physics"
  },
  {
+  "id": "butsuri-denjiki-54",
+  "title": "54_静電気力がする仕事と道すじ",
+  "unit": "第1章 電場",
+  "desc": "遠回りすると、静電気力がする仕事は増える？",
+  "url": "https://physicsteacher-sho.github.io/physics-sim/butsuri/denjiki/54.html",
+  "emoji": "⚡",
+  "type": "basic",
+  "field": "electromagnetism",
+  "source": "",
+  "tags": "",
+  "level": "physics"
+ },
+ {
   "id": "butsuri-denjiki-14",
   "title": "18_自由電子とオームの法則",
   "unit": "第2章 電流",
@@ -338,6 +351,19 @@
   "level": "physics"
  },
  {
+  "id": "butsuri-denjiki-55",
+  "title": "55_ダイオードと整流（半波整流）",
+  "unit": "第2章 電流",
+  "desc": "ダイオードを通すと、抵抗の電圧はどんな波形になる？",
+  "url": "https://physicsteacher-sho.github.io/physics-sim/butsuri/denjiki/55.html",
+  "emoji": "⚡",
+  "type": "basic",
+  "field": "electromagnetism",
+  "source": "",
+  "tags": "",
+  "level": "physics"
+ },
+ {
   "id": "butsuri-denjiki-22",
   "title": "27_直線電流の磁場と重ねあわせ",
   "unit": "第3章 電流と磁場",
@@ -434,6 +460,19 @@
   "unit": "第3章 電流と磁場",
   "desc": "粒子はどうやって加速される？",
   "url": "https://physicsteacher-sho.github.io/physics-sim/butsuri/denjiki/34.html",
+  "emoji": "⚡",
+  "type": "basic",
+  "field": "electromagnetism",
+  "source": "",
+  "tags": "",
+  "level": "physics"
+ },
+ {
+  "id": "butsuri-denjiki-56",
+  "title": "56_直流モーターのしくみ",
+  "unit": "第3章 電流と磁場",
+  "desc": "コイルは、なぜ同じ向きに回り続けられる？",
+  "url": "https://physicsteacher-sho.github.io/physics-sim/butsuri/denjiki/56.html",
   "emoji": "⚡",
   "type": "basic",
   "field": "electromagnetism",
